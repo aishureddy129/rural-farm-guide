@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AdminLoginRouteImport } from './routes/admin-login'
+import { Route as AdminProcurementRouteImport } from './routes/admin-procurement'
 import { Route as AssistantRouteImport } from './routes/assistant'
 import { Route as CropDoctorRouteImport } from './routes/crop-doctor'
 import { Route as IssueMapRouteImport } from './routes/issue-map'
@@ -19,6 +20,7 @@ import { Route as KnowledgeRouteImport } from './routes/knowledge'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as MarketRouteImport } from './routes/market'
 import { Route as MyFarmRouteImport } from './routes/my-farm'
+import { Route as ProcurementRouteImport } from './routes/procurement'
 import { Route as ReportRouteImport } from './routes/report'
 import { Route as SchemesRouteImport } from './routes/schemes'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -39,6 +41,11 @@ const AdminRoute = AdminRouteImport.update({
 const AdminLoginRoute = AdminLoginRouteImport.update({
   id: '/admin-login',
   path: '/admin-login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminProcurementRoute = AdminProcurementRouteImport.update({
+  id: '/admin-procurement',
+  path: '/admin-procurement',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AssistantRoute = AssistantRouteImport.update({
@@ -76,6 +83,11 @@ const MyFarmRoute = MyFarmRouteImport.update({
   path: '/my-farm',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProcurementRoute = ProcurementRouteImport.update({
+  id: '/procurement',
+  path: '/procurement',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReportRoute = ReportRouteImport.update({
   id: '/report',
   path: '/report',
@@ -111,6 +123,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/admin-login': typeof AdminLoginRoute
+  '/admin-procurement': typeof AdminProcurementRoute
   '/assistant': typeof AssistantRoute
   '/crop-doctor': typeof CropDoctorRoute
   '/issue-map': typeof IssueMapRoute
@@ -118,6 +131,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/market': typeof MarketRoute
   '/my-farm': typeof MyFarmRoute
+  '/procurement': typeof ProcurementRoute
   '/report': typeof ReportRoute
   '/schemes': typeof SchemesRoute
   '/services': typeof ServicesRoute
@@ -129,6 +143,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/admin-login': typeof AdminLoginRoute
+  '/admin-procurement': typeof AdminProcurementRoute
   '/assistant': typeof AssistantRoute
   '/crop-doctor': typeof CropDoctorRoute
   '/issue-map': typeof IssueMapRoute
@@ -136,6 +151,7 @@ export interface FileRoutesByTo {
   '/login': typeof LoginRoute
   '/market': typeof MarketRoute
   '/my-farm': typeof MyFarmRoute
+  '/procurement': typeof ProcurementRoute
   '/report': typeof ReportRoute
   '/schemes': typeof SchemesRoute
   '/services': typeof ServicesRoute
@@ -148,6 +164,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/admin-login': typeof AdminLoginRoute
+  '/admin-procurement': typeof AdminProcurementRoute
   '/assistant': typeof AssistantRoute
   '/crop-doctor': typeof CropDoctorRoute
   '/issue-map': typeof IssueMapRoute
@@ -155,6 +172,7 @@ export interface FileRoutesById {
   '/login': typeof LoginRoute
   '/market': typeof MarketRoute
   '/my-farm': typeof MyFarmRoute
+  '/procurement': typeof ProcurementRoute
   '/report': typeof ReportRoute
   '/schemes': typeof SchemesRoute
   '/services': typeof ServicesRoute
@@ -168,6 +186,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/admin-login'
+    | '/admin-procurement'
     | '/assistant'
     | '/crop-doctor'
     | '/issue-map'
@@ -175,6 +194,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/market'
     | '/my-farm'
+    | '/procurement'
     | '/report'
     | '/schemes'
     | '/services'
@@ -186,6 +206,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/admin-login'
+    | '/admin-procurement'
     | '/assistant'
     | '/crop-doctor'
     | '/issue-map'
@@ -193,6 +214,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/market'
     | '/my-farm'
+    | '/procurement'
     | '/report'
     | '/schemes'
     | '/services'
@@ -204,6 +226,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/admin-login'
+    | '/admin-procurement'
     | '/assistant'
     | '/crop-doctor'
     | '/issue-map'
@@ -211,6 +234,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/market'
     | '/my-farm'
+    | '/procurement'
     | '/report'
     | '/schemes'
     | '/services'
@@ -223,6 +247,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRoute
   AdminLoginRoute: typeof AdminLoginRoute
+  AdminProcurementRoute: typeof AdminProcurementRoute
   AssistantRoute: typeof AssistantRoute
   CropDoctorRoute: typeof CropDoctorRoute
   IssueMapRoute: typeof IssueMapRoute
@@ -230,6 +255,7 @@ export interface RootRouteChildren {
   LoginRoute: typeof LoginRoute
   MarketRoute: typeof MarketRoute
   MyFarmRoute: typeof MyFarmRoute
+  ProcurementRoute: typeof ProcurementRoute
   ReportRoute: typeof ReportRoute
   SchemesRoute: typeof SchemesRoute
   ServicesRoute: typeof ServicesRoute
@@ -259,6 +285,13 @@ declare module '@tanstack/react-router' {
       path: '/admin-login'
       fullPath: '/admin-login'
       preLoaderRoute: typeof AdminLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin-procurement': {
+      id: '/admin-procurement'
+      path: '/admin-procurement'
+      fullPath: '/admin-procurement'
+      preLoaderRoute: typeof AdminProcurementRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/assistant': {
@@ -310,6 +343,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MyFarmRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/procurement': {
+      id: '/procurement'
+      path: '/procurement'
+      fullPath: '/procurement'
+      preLoaderRoute: typeof ProcurementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/report': {
       id: '/report'
       path: '/report'
@@ -359,6 +399,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
   AdminLoginRoute: AdminLoginRoute,
+  AdminProcurementRoute: AdminProcurementRoute,
   AssistantRoute: AssistantRoute,
   CropDoctorRoute: CropDoctorRoute,
   IssueMapRoute: IssueMapRoute,
@@ -366,6 +407,7 @@ const rootRouteChildren: RootRouteChildren = {
   LoginRoute: LoginRoute,
   MarketRoute: MarketRoute,
   MyFarmRoute: MyFarmRoute,
+  ProcurementRoute: ProcurementRoute,
   ReportRoute: ReportRoute,
   SchemesRoute: SchemesRoute,
   ServicesRoute: ServicesRoute,

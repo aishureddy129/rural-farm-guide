@@ -10,7 +10,8 @@ import {
   Menu,
   Megaphone,
   Phone,
-  Search,
+   Search,
+  Wheat,
   X,
 } from "lucide-react";
 import { useState, type ChangeEvent } from "react";
@@ -34,7 +35,8 @@ type NavItem = {
     | "/issue-map"
     | "/knowledge"
     | "/services"
-    | "/tracking";
+    | "/tracking"
+    | "/procurement";
 
   labelKey:
     | "nav.home"
@@ -48,7 +50,8 @@ type NavItem = {
     | "nav.issueMap"
     | "nav.knowledge"
     | "nav.services"
-    | "nav.trackReport";
+    | "nav.trackReport"
+    | "nav.procurement";
 
   shortKey:
     | "navShort.home"
@@ -62,7 +65,8 @@ type NavItem = {
     | "navShort.issueMap"
     | "navShort.knowledge"
     | "navShort.services"
-    | "navShort.trackReport";
+    | "navShort.trackReport"
+    | "navShort.procurement";
 
   icon: typeof Home;
 };
@@ -134,11 +138,17 @@ const navItems: NavItem[] = [
     shortKey: "navShort.services",
     icon: Phone,
   },
-  {
+    {
     to: "/tracking",
     labelKey: "nav.trackReport",
     shortKey: "navShort.trackReport",
     icon: Search,
+  },
+  {
+    to: "/procurement",
+    labelKey: "nav.procurement",
+    shortKey: "navShort.procurement",
+    icon: Wheat,
   },
 ];
 
@@ -156,8 +166,16 @@ export function SiteHeader() {
     return (t as (key: string) => string)(key);
   };
 
-  const primaryNav = navItems.slice(0, 6);
-
+ const primaryNav = navItems.filter(
+  (item) =>
+    item.to === "/" ||
+    item.to === "/assistant" ||
+    item.to === "/crop-doctor" ||
+    item.to === "/schemes" ||
+    item.to === "/weather" ||
+    item.to === "/market" ||
+    item.to === "/procurement",
+);
   function handleLanguageChange(
     event: ChangeEvent<HTMLSelectElement>,
   ) {

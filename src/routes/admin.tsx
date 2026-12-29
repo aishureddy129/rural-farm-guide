@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import {
   Search,
@@ -9,6 +9,7 @@ import {
   MapPin,
   Image as ImageIcon,
   LayoutDashboard,
+  Wheat,
 } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
@@ -991,7 +992,26 @@ function AdminPage() {
   >("All");
 
   const [message, setMessage] = useState("");
+ 
 
+
+useEffect(() => {
+  const loadProcurementBookings = async () => {
+    const { data, error } = await supabase
+      .from("procurement_bookings")
+      .select("*")
+      .order("created_at", { ascending: false });
+
+    if (error) {
+      console.error("Error loading procurement bookings:", error);
+      return;
+    }
+
+    setProcurementBookings(data || []);
+  };
+
+  loadProcurementBookings();
+}, []);
   /* =======================================================
      LOAD REPORTS
   ======================================================= */
@@ -1460,7 +1480,16 @@ function AdminPage() {
         title={text.title}
         description={text.description}
       />
-
+      
+<div className="mb-4">
+  <Link
+    to="/admin-procurement"
+    className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
+  >
+    <Wheat className="h-4 w-4" />
+    Farmer Procurement Management
+  </Link>
+</div>
       <Section>
         <div className="space-y-6">
 
@@ -1563,6 +1592,7 @@ function AdminPage() {
               </CardHeader>
             </Card>
           </div>
+          
 
           {/* ===============================================
               REPORT CARD

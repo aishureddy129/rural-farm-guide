@@ -26,6 +26,7 @@ export const Route = createFileRoute("/")({
 type RoleText = {
   welcome: string;
   choose: string;
+  subtitle: string;
 
   citizen: string;
   citizenDescription: string;
@@ -46,7 +47,9 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   ======================================================= */
 
   en: {
-    welcome: "Welcome to GramSahay AI",
+  welcome: "Welcome to GramSahay AI",
+
+  subtitle: "{currentText.subtitle}",
 
     choose:
       "Please select how you want to continue",
@@ -75,6 +78,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   te: {
     welcome:
       "గ్రామసహాయ్ AIకి స్వాగతం",
+        subtitle: "స్మార్ట్ గ్రామీణ సహాయ వేదిక",
 
     choose:
       "మీరు ఎలా కొనసాగాలనుకుంటున్నారో ఎంచుకోండి",
@@ -105,6 +109,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   hi: {
     welcome:
       "ग्रामसहाय AI में आपका स्वागत है",
+        subtitle: "स्मार्ट ग्रामीण सहायता",
 
     choose:
       "कृपया चुनें कि आप कैसे आगे बढ़ना चाहते हैं",
@@ -135,6 +140,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   mr: {
     welcome:
       "ग्रामसहाय AI मध्ये आपले स्वागत आहे",
+        subtitle: "स्मार्ट ग्रामीण सहाय्य",
 
     choose:
       "कृपया तुम्हाला कसे पुढे जायचे आहे ते निवडा",
@@ -165,6 +171,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   ta: {
     welcome:
       "கிராமசகாய் AI-க்கு வரவேற்கிறோம்",
+        subtitle: "ஸ்மார்ட் கிராமப்புற உதவி",
 
     choose:
       "நீங்கள் எவ்வாறு தொடர விரும்புகிறீர்கள் என்பதைத் தேர்ந்தெடுக்கவும்",
@@ -195,6 +202,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   kn: {
     welcome:
       "ಗ್ರಾಮಸಹಾಯ್ AI ಗೆ ಸ್ವಾಗತ",
+        subtitle: "ಸ್ಮಾರ್ಟ್ ಗ್ರಾಮೀಣ ಸಹಾಯ",
 
     choose:
       "ನೀವು ಹೇಗೆ ಮುಂದುವರಿಯಲು ಬಯಸುತ್ತೀರಿ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ",
@@ -225,6 +233,7 @@ const roleTexts: Record<LanguageCode, RoleText> = {
   bn: {
     welcome:
       "গ্রামসহায় AI-তে স্বাগতম",
+        subtitle: "স্মার্ট গ্রামীণ সহায়তা",
 
     choose:
       "আপনি কীভাবে এগিয়ে যেতে চান তা নির্বাচন করুন",
@@ -344,7 +353,7 @@ function RoleSelectionPage() {
               </div>
 
               <div className="text-[10px] font-medium uppercase tracking-[0.2em] text-white/75 sm:text-xs">
-                Smart Rural Assistance
+                {currentText.subtitle}
               </div>
 
             </div>

@@ -4,6 +4,7 @@ import { assistant, type AssistantKey } from "./pages/assistant";
 import { cropDoctor, type CropDoctorKey } from "./pages/crop-doctor";
 import { schemes, type SchemesKey } from "./pages/schemes";
 import { weather, type WeatherKey } from "./pages/weather";
+import { procurement, type ProcurementKey } from "./pages/procurement";
 
 export { languages };
 export type { LanguageCode };
@@ -42,6 +43,7 @@ const en = {
   "nav.issueMap": "Issue Map",
   "nav.knowledge": "Knowledge Hub",
   "nav.services": "Essential Services",
+  "nav.procurement": "Procurement Management",
   "nav.admin": "Admin Dashboard",
 
   "navShort.home": "Home",
@@ -56,6 +58,7 @@ const en = {
   "navShort.issueMap": "Issue Map",
   "navShort.knowledge": "Knowledge",
   "navShort.services": "Services",
+  "navShort.procurement": "Procurement",
   "navShort.admin": "Admin",
 
   "page.assistant.eyebrow": "Always available",
@@ -171,6 +174,7 @@ const te: Dict = {
   "nav.issueMap": "సమస్యల మ్యాప్",
   "nav.knowledge": "విజ్ఞాన కేంద్రం",
   "nav.services": "అవసరమైన సేవలు",
+  "nav.procurement": "రైతు ఉత్పత్తుల సేకరణ నిర్వహణ",
   "nav.admin": "అధికారుల డాష్‌బోర్డ్",
 
   "navShort.home": "హోమ్",
@@ -185,6 +189,7 @@ const te: Dict = {
   "navShort.issueMap": "సమస్యల మ్యాప్",
   "navShort.knowledge": "విజ్ఞానం",
   "navShort.services": "సేవలు",
+  "navShort.procurement": "సేకరణ",
   "navShort.admin": "అడ్మిన్",
 
   "page.assistant.eyebrow": "ఎప్పుడైనా అందుబాటులో",
@@ -297,6 +302,7 @@ const hi: Dict = {
   "nav.issueMap": "समस्या मानचित्र",
   "nav.knowledge": "जानकारी केंद्र",
   "nav.services": "ज़रूरी सेवाएँ",
+  "nav.procurement": "किसान उपज खरीद प्रबंधन",
   "nav.admin": "अधिकारी डैशबोर्ड",
 
   "navShort.home": "होम",
@@ -311,6 +317,7 @@ const hi: Dict = {
   "navShort.issueMap": "मानचित्र",
   "navShort.knowledge": "जानकारी",
   "navShort.services": "सेवाएँ",
+  "navShort.procurement": "खरीद",
   "navShort.admin": "एडमिन",
 
   "page.assistant.eyebrow": "हर समय उपलब्ध",
@@ -423,6 +430,7 @@ const mr: Dict = {
   "nav.issueMap": "तक्रार नकाशा",
   "nav.knowledge": "माहिती केंद्र",
   "nav.services": "आवश्यक सेवा",
+  "nav.procurement": "शेतमाल खरेदी व्यवस्थापन",
   "nav.admin": "अधिकारी डॅशबोर्ड",
 
   "navShort.home": "मुख्यपृष्ठ",
@@ -437,6 +445,7 @@ const mr: Dict = {
   "navShort.issueMap": "नकाशा",
   "navShort.knowledge": "माहिती",
   "navShort.services": "सेवा",
+  "navShort.procurement": "खरेदी",
   "navShort.admin": "अ‍ॅडमिन",
 
   "page.assistant.eyebrow": "कधीही उपलब्ध",
@@ -549,6 +558,7 @@ const ta: Dict = {
   "nav.issueMap": "புகார் வரைபடம்",
   "nav.knowledge": "அறிவு மையம்",
   "nav.services": "அத்தியாவசிய சேவைகள்",
+  "nav.procurement": "விவசாய விளைபொருள் கொள்முதல் மேலாண்மை",
   "nav.admin": "அதிகாரி டாஷ்போர்டு",
 
   "navShort.home": "முகப்பு",
@@ -563,6 +573,7 @@ const ta: Dict = {
   "navShort.issueMap": "வரைபடம்",
   "navShort.knowledge": "அறிவு",
   "navShort.services": "சேவைகள்",
+  "navShort.procurement": "கொள்முதல்",
   "navShort.admin": "நிர்வாகம்",
 
   "page.assistant.eyebrow": "எப்போதும் கிடைக்கும்",
@@ -675,6 +686,7 @@ const kn: Dict = {
   "nav.issueMap": "ಸಮಸ್ಯೆ ನಕ್ಷೆ",
   "nav.knowledge": "ಜ್ಞಾನ ಕೇಂದ್ರ",
   "nav.services": "ಅಗತ್ಯ ಸೇವೆಗಳು",
+  "nav.procurement": "ರೈತರ ಉತ್ಪನ್ನ ಖರೀದಿ ನಿರ್ವಹಣೆ",
   "nav.admin": "ಅಧಿಕಾರಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
 
   "navShort.home": "ಮುಖಪುಟ",
@@ -689,6 +701,7 @@ const kn: Dict = {
   "navShort.issueMap": "ನಕ್ಷೆ",
   "navShort.knowledge": "ಜ್ಞಾನ",
   "navShort.services": "ಸೇವೆಗಳು",
+  "navShort.procurement": "ಖರೀದಿ",
   "navShort.admin": "ಆಡಳಿತ",
 
   "page.assistant.eyebrow": "ಯಾವಾಗಲೂ ಲಭ್ಯ",
@@ -801,6 +814,7 @@ const bn: Dict = {
   "nav.issueMap": "সমস্যার মানচিত্র",
   "nav.knowledge": "জ্ঞান কেন্দ্র",
   "nav.services": "জরুরি পরিষেবা",
+  "nav.procurement": "কৃষিপণ্য সংগ্রহ ব্যবস্থাপনা",
   "nav.admin": "প্রশাসন ড্যাশবোর্ড",
 
   "navShort.home": "হোম",
@@ -815,6 +829,7 @@ const bn: Dict = {
   "navShort.issueMap": "মানচিত্র",
   "navShort.knowledge": "জ্ঞান",
   "navShort.services": "পরিষেবা",
+  "navShort.procurement": "সংগ্রহ",
   "navShort.admin": "অ্যাডমিন",
 
   "page.assistant.eyebrow": "সবসময় পাশে",
@@ -903,22 +918,43 @@ const core: Record<LanguageCode, Dict> = {
   bn,
 };
 
+
 export type TranslationKey =
   | CoreKey
   | AssistantKey
   | CropDoctorKey
   | SchemesKey
-  | WeatherKey;
+  | WeatherKey
+  | `procurement.${ProcurementKey}`;
 
 export const dictionaries = Object.fromEntries(
-  languages.map((l) => [
-    l.code,
-    {
-      ...core[l.code],
-      ...assistant[l.code],
-      ...cropDoctor[l.code],
-      ...schemes[l.code],
-      ...weather[l.code],
-    },
-  ]),
+  languages.map((l) => {
+    const procurementEntries: Record<string, string> = {};
+
+    for (const key in procurement[l.code]) {
+      procurementEntries[`procurement.${key}`] =
+        procurement[l.code][key as ProcurementKey];
+    }
+
+    return [
+      l.code,
+      {
+        ...en,
+        ...core[l.code],
+        ...assistant[l.code],
+        ...cropDoctor[l.code],
+        ...schemes[l.code],
+        ...weather[l.code],
+        ...procurementEntries,
+      },
+    ];
+  })
 ) as Record<LanguageCode, Record<TranslationKey, string>>;
+
+console.log("Telugu procurement dictionary:", procurement.te);
+console.log("Source Telugu Rice:", procurement.te.rice);
+console.log("FINAL RICE CHECK:", dictionaries.te["procurement.rice"]);
+console.log("FINAL TOMATO CHECK:", dictionaries.te["procurement.tomato"]);
+
+console.log("Final Telugu Rice:", dictionaries.te["procurement.rice"]);
+ 

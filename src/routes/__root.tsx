@@ -288,6 +288,7 @@ function RootComponent() {
     "/services",
     "/report",
     "/tracking",
+    "/procurement",
   ];
 
   const isCitizenPage =

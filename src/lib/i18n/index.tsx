@@ -60,12 +60,16 @@ export function I18nProvider({
     }
   }, []);
 
-  const t = useCallback(
-    (key: TranslationKey): string => {
-      return dictionaries[lang]?.[key] ?? dictionaries.en?.[key] ?? key;
-    },
-    [lang],
-  );
+ const t = useCallback(
+  (key: TranslationKey): string => {
+    console.log("Current language:", lang);
+    console.log("Hindi wheat:", dictionaries.hi?.["procurement.wheat"]);
+    console.log("Selected wheat:", dictionaries[lang]?.["procurement.wheat"]);
+
+    return dictionaries[lang]?.[key] ?? dictionaries.en?.[key] ?? key;
+  },
+  [lang],
+);
 
   const value = useMemo(
     () => ({

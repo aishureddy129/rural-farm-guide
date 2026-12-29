@@ -8,6 +8,7 @@ import {
   Send,
   User,
   Leaf,
+  Wheat,
   Landmark,
   CloudSun,
   IndianRupee,
@@ -515,6 +516,16 @@ const dashboardText: Record<
     subtitle: string;
     crop: string;
     schemes: string;
+        cropDescription: string;
+    schemesDescription: string;
+    weatherDescription: string;
+    marketDescription: string;
+    reportDescription: string;
+    mapDescription: string;
+    knowledgeDescription: string;
+    servicesDescription: string;
+    trackReportDescription: string;
+    procurementDescription: string;
     weather: string;
     market: string;
     report: string;
@@ -522,12 +533,23 @@ const dashboardText: Record<
     knowledge: string;
     services: string;
     trackReport: string;
+    procurement: string;
     logout: string;
   }
 > = {
   en: {
     welcome: "Welcome",
     subtitle: "Everything you need for your village and farm, in one place.",
+      cropDescription: "Diagnose crop problems",
+  schemesDescription: "Find schemes you may qualify for",
+  weatherDescription: "Plan farming using weather information",
+  marketDescription: "Check agricultural market prices",
+  reportDescription: "Report road and village problems",
+  mapDescription: "View reported rural issues",
+  knowledgeDescription: "Learn farming and rural skills",
+  servicesDescription: "Find essential nearby services",
+  trackReportDescription: "Track the status of your submitted report",
+  procurementDescription: "Schedule produce submission and track procurement status",
     crop: "Crop Doctor",
     schemes: "Government Schemes",
     weather: "Weather & Advisory",
@@ -537,12 +559,23 @@ const dashboardText: Record<
     knowledge: "Knowledge Center",
     services: "Essential Services",
     trackReport: "Track Report",
+    procurement: "Procurement Management",
     logout: "Logout",
   },
 
   te: {
     welcome: "స్వాగతం",
     subtitle: "మీ గ్రామం మరియు వ్యవసాయానికి అవసరమైన సేవలు ఒకే చోట.",
+      cropDescription: "పంట సమస్యలను గుర్తించండి",
+  schemesDescription: "మీకు అర్హత ఉన్న పథకాలను కనుగొనండి",
+  weatherDescription: "వాతావరణ సమాచారంతో వ్యవసాయాన్ని ప్రణాళిక చేయండి",
+  marketDescription: "వ్యవసాయ మార్కెట్ ధరలను తెలుసుకోండి",
+  reportDescription: "రోడ్లు మరియు గ్రామ సమస్యలను నివేదించండి",
+  mapDescription: "నివేదించిన గ్రామీణ సమస్యలను చూడండి",
+  knowledgeDescription: "వ్యవసాయం మరియు గ్రామీణ నైపుణ్యాలను నేర్చుకోండి",
+  servicesDescription: "దగ్గరలోని అవసరమైన సేవలను కనుగొనండి",
+  trackReportDescription: "మీరు సమర్పించిన ఫిర్యాదు స్థితిని తెలుసుకోండి",
+  procurementDescription: "ఉత్పత్తుల సమర్పణను షెడ్యూల్ చేసి కొనుగోలు స్థితిని ట్రాక్ చేయండి",
     crop: "పంట వైద్యుడు",
     schemes: "ప్రభుత్వ పథకాలు",
     weather: "వాతావరణం & సలహా",
@@ -552,12 +585,23 @@ const dashboardText: Record<
     knowledge: "జ్ఞాన కేంద్రం",
     services: "అత్యవసర సేవలు",
     trackReport: "రిపోర్ట్‌ను ట్రాక్ చేయండి",
+    procurement: "కొనుగోలు నిర్వహణ",
     logout: "లాగ్ అవుట్",
   },
 
   hi: {
     welcome: "स्वागत है",
     subtitle: "आपके गाँव और खेती के लिए जरूरी सेवाएँ एक ही जगह।",
+      cropDescription: "फसल की समस्याओं का पता लगाएँ",
+  schemesDescription: "अपने लिए उपयुक्त योजनाएँ खोजें",
+  weatherDescription: "मौसम की जानकारी से खेती की योजना बनाएँ",
+  marketDescription: "कृषि मंडी के भाव देखें",
+  reportDescription: "सड़क और गाँव की समस्याओं की रिपोर्ट करें",
+  mapDescription: "रिपोर्ट की गई ग्रामीण समस्याएँ देखें",
+  knowledgeDescription: "खेती और ग्रामीण कौशल सीखें",
+  servicesDescription: "आस-पास की आवश्यक सेवाएँ खोजें",
+  trackReportDescription: "अपनी जमा की गई रिपोर्ट की स्थिति देखें",
+  procurementDescription: "उपज जमा करने का समय तय करें और खरीद की स्थिति देखें",
     crop: "फसल डॉक्टर",
     schemes: "सरकारी योजनाएँ",
     weather: "मौसम और सलाह",
@@ -567,12 +611,23 @@ const dashboardText: Record<
     knowledge: "ज्ञान केंद्र",
     services: "आवश्यक सेवाएँ",
     trackReport: "रिपोर्ट ट्रैक करें",
+    procurement: "खरीद प्रबंधन",
     logout: "लॉग आउट",
   },
 
   mr: {
     welcome: "स्वागत आहे",
     subtitle: "तुमच्या गावासाठी आणि शेतीसाठी आवश्यक सेवा एकाच ठिकाणी.",
+      cropDescription: "पिकांच्या समस्यांचे निदान करा",
+  schemesDescription: "तुमच्यासाठी योग्य योजना शोधा",
+  weatherDescription: "हवामानाच्या माहितीवरून शेतीचे नियोजन करा",
+  marketDescription: "शेतीमालाचे बाजारभाव तपासा",
+  reportDescription: "रस्ते आणि गावातील समस्यांची तक्रार करा",
+  mapDescription: "नोंदवलेल्या ग्रामीण समस्या पाहा",
+  knowledgeDescription: "शेती आणि ग्रामीण कौशल्ये शिका",
+  servicesDescription: "जवळच्या आवश्यक सेवा शोधा",
+  trackReportDescription: "तुम्ही सादर केलेल्या तक्रारीची स्थिती पाहा",
+  procurementDescription: "माल जमा करण्याची वेळ ठरवा आणि खरेदीची स्थिती तपासा",
     crop: "पीक डॉक्टर",
     schemes: "शासकीय योजना",
     weather: "हवामान व सल्ला",
@@ -582,6 +637,7 @@ const dashboardText: Record<
     knowledge: "ज्ञान केंद्र",
     services: "आवश्यक सेवा",
     trackReport: "तक्रार ट्रॅक करा",
+    procurement: "खरेदी व्यवस्थापन",
     logout: "लॉग आउट",
   },
 
@@ -589,6 +645,16 @@ const dashboardText: Record<
     welcome: "வரவேற்கிறோம்",
     subtitle:
       "உங்கள் கிராமம் மற்றும் விவசாயத்திற்குத் தேவையான அனைத்தும் ஒரே இடத்தில்.",
+        cropDescription: "பயிர் பிரச்சினைகளைக் கண்டறியுங்கள்",
+  schemesDescription: "உங்களுக்குத் தகுதியான திட்டங்களைக் கண்டறியுங்கள்",
+  weatherDescription: "வானிலைத் தகவலின் அடிப்படையில் விவசாயத்தைத் திட்டமிடுங்கள்",
+  marketDescription: "விவசாய சந்தை விலைகளைப் பாருங்கள்",
+  reportDescription: "சாலை மற்றும் கிராமப் பிரச்சினைகளைப் புகாரளியுங்கள்",
+  mapDescription: "புகாரளிக்கப்பட்ட கிராமப் பிரச்சினைகளைப் பாருங்கள்",
+  knowledgeDescription: "விவசாயம் மற்றும் கிராமப்புறத் திறன்களைக் கற்றுக்கொள்ளுங்கள்",
+  servicesDescription: "அருகிலுள்ள அத்தியாவசிய சேவைகளைக் கண்டறியுங்கள்",
+  trackReportDescription: "நீங்கள் சமர்ப்பித்த புகாரின் நிலையைப் பாருங்கள்",
+  procurementDescription: "விளைபொருள் சமர்ப்பிப்பைத் திட்டமிட்டு கொள்முதல் நிலையைப் பின்தொடருங்கள்",
     crop: "பயிர் மருத்துவர்",
     schemes: "அரசு திட்டங்கள்",
     weather: "வானிலை மற்றும் ஆலோசனை",
@@ -598,6 +664,7 @@ const dashboardText: Record<
     knowledge: "அறிவு மையம்",
     services: "அத்தியாவசிய சேவைகள்",
     trackReport: "புகாரை கண்காணிக்கவும்",
+    procurement: "கொள்முதல் மேலாண்மை",
     logout: "வெளியேறு",
   },
 
@@ -605,6 +672,16 @@ const dashboardText: Record<
     welcome: "ಸ್ವಾಗತ",
     subtitle:
       "ನಿಮ್ಮ ಗ್ರಾಮ ಮತ್ತು ಕೃಷಿಗೆ ಅಗತ್ಯವಿರುವ ಎಲ್ಲವೂ ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ.",
+        cropDescription: "ಬೆಳೆ ಸಮಸ್ಯೆಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ",
+  schemesDescription: "ನಿಮಗೆ ಅರ್ಹವಾದ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+  weatherDescription: "ಹವಾಮಾನ ಮಾಹಿತಿಯೊಂದಿಗೆ ಕೃಷಿಯನ್ನು ಯೋಜಿಸಿ",
+  marketDescription: "ಕೃಷಿ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+  reportDescription: "ರಸ್ತೆ ಮತ್ತು ಗ್ರಾಮದ ಸಮಸ್ಯೆಗಳನ್ನು ವರದಿ ಮಾಡಿ",
+  mapDescription: "ವರದಿಯಾದ ಗ್ರಾಮೀಣ ಸಮಸ್ಯೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+  knowledgeDescription: "ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ ಕೌಶಲ್ಯಗಳನ್ನು ಕಲಿಯಿರಿ",
+  servicesDescription: "ಹತ್ತಿರದ ಅಗತ್ಯ ಸೇವೆಗಳನ್ನು ಹುಡುಕಿ",
+  trackReportDescription: "ನೀವು ಸಲ್ಲಿಸಿದ ವರದಿಯ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+  procurementDescription: "ಉತ್ಪನ್ನ ಸಲ್ಲಿಕೆಯನ್ನು ನಿಗದಿಪಡಿಸಿ ಮತ್ತು ಖರೀದಿ ಸ್ಥಿತಿಯನ್ನು ಗಮನಿಸಿ",
     crop: "ಬೆಳೆ ವೈದ್ಯ",
     schemes: "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
     weather: "ಹವಾಮಾನ ಮತ್ತು ಸಲಹೆ",
@@ -614,12 +691,23 @@ const dashboardText: Record<
     knowledge: "ಜ್ಞಾನ ಕೇಂದ್ರ",
     services: "ಅಗತ್ಯ ಸೇವೆಗಳು",
     trackReport: "ವರದಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    procurement: "ಖರೀದಿ ನಿರ್ವಹಣೆ",
     logout: "ಲಾಗ್ ಔಟ್",
   },
 
   bn: {
     welcome: "স্বাগতম",
     subtitle: "আপনার গ্রাম ও কৃষির জন্য প্রয়োজনীয় সবকিছু এক জায়গায়।",
+      cropDescription: "ফসলের সমস্যা নির্ণয় করুন",
+  schemesDescription: "আপনার যোগ্য সরকারি প্রকল্প খুঁজুন",
+  weatherDescription: "আবহাওয়ার তথ্য দিয়ে চাষের পরিকল্পনা করুন",
+  marketDescription: "কৃষি বাজারদর দেখুন",
+  reportDescription: "রাস্তা ও গ্রামের সমস্যার রিপোর্ট করুন",
+  mapDescription: "রিপোর্ট করা গ্রামীণ সমস্যাগুলি দেখুন",
+  knowledgeDescription: "কৃষি ও গ্রামীণ দক্ষতা শিখুন",
+  servicesDescription: "কাছাকাছি প্রয়োজনীয় পরিষেবা খুঁজুন",
+  trackReportDescription: "আপনার জমা দেওয়া রিপোর্টের অবস্থা দেখুন",
+  procurementDescription: "ফসল জমা দেওয়ার সময় নির্ধারণ করুন এবং ক্রয়ের অবস্থা দেখুন",
     crop: "ফসল ডাক্তার",
     schemes: "সরকারি প্রকল্প",
     weather: "আবহাওয়া ও পরামর্শ",
@@ -629,6 +717,7 @@ const dashboardText: Record<
     knowledge: "জ্ঞান কেন্দ্র",
     services: "প্রয়োজনীয় পরিষেবা",
     trackReport: "রিপোর্ট ট্র্যাক করুন",
+    procurement: "ক্রয় ব্যবস্থাপনা",
     logout: "লগ আউট",
   },
 };
@@ -666,6 +755,9 @@ const nextId = (): number => {
 
 function AssistantPage() {
   const { lang: homeLang, t } = useI18n();
+  console.log("CURRENT DASHBOARD LANGUAGE:", homeLang);
+console.log("TRACK DESCRIPTION:", dashboardText[homeLang]?.trackReportDescription);
+console.log("PROCUREMENT DESCRIPTION:", dashboardText[homeLang]?.procurementDescription);
 
   const [userName, setUserName] = useState("Citizen");
 
@@ -954,7 +1046,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Diagnose crop problems
+               {dashboardText[lang].cropDescription}
               </p>
             </Link>
 
@@ -972,7 +1064,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Find schemes you may qualify for
+                {dashboardText[lang].schemesDescription}
               </p>
             </Link>
 
@@ -990,7 +1082,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Plan farming using weather information
+               {dashboardText[lang].weatherDescription}
               </p>
             </Link>
 
@@ -1008,7 +1100,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Check agricultural market prices
+               {dashboardText[lang].marketDescription}
               </p>
             </Link>
 
@@ -1026,7 +1118,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Report road and village problems
+               {dashboardText[lang].reportDescription}
               </p>
             </Link>
 
@@ -1044,7 +1136,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                View reported rural issues
+                {dashboardText[lang].mapDescription}
               </p>
             </Link>
 
@@ -1062,7 +1154,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Learn farming and rural skills
+                {dashboardText[lang].knowledgeDescription}
               </p>
             </Link>
 
@@ -1080,7 +1172,7 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Find essential nearby services
+                {dashboardText[lang].servicesDescription}
               </p>
             </Link>
 
@@ -1098,9 +1190,26 @@ function AssistantPage() {
               </h3>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Track the status of your submitted report
+               {dashboardText[lang].trackReportDescription}
               </p>
             </Link>
+            {/* PROCUREMENT MANAGEMENT */}
+<Link
+  to="/procurement"
+  className="group rounded-2xl border border-border bg-card p-5 shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-md"
+>
+  <div className="flex size-12 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+    <Wheat className="size-6" />
+  </div>
+
+  <h3 className="mt-4 font-semibold text-foreground">
+    {dashboardText[lang].procurement}
+  </h3>
+
+  <p className="mt-1 text-sm text-muted-foreground">
+   {dashboardText[lang].procurementDescription}
+  </p>
+</Link>
 
           </div>
         </div>
